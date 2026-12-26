@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Flutter Clean BLoC Blueprint">
+  <defs>
+    <clipPath id="bp-clip">
+      <rect x="12" y="12" width="1176" height="216" rx="16"/>
+    </clipPath>
+    <pattern id="bp-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363D" stroke-width="0.7" stroke-opacity="0.32"/>
+      <circle cx="0" cy="0" r="1" fill="#38BDF8" fill-opacity="0.18"/>
+    </pattern>
+    <radialGradient id="bp-glow-teal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#14B8A6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bp-glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bp-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#14B8A6" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bp-divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="bp-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .bp-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .bp-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <rect width="1200" height="240" fill="#0D1117"/>
+  <rect x="12" y="12" width="1176" height="216" rx="16" fill="#161B22"/>
+
+  <g clip-path="url(#bp-clip)">
+    <rect x="12" y="12" width="1176" height="216" fill="url(#bp-grid)"/>
+    <ellipse cx="240" cy="70" rx="340" ry="170" fill="url(#bp-glow-teal)">
+      <animateTransform attributeName="transform" type="translate" values="-15,-8; 35,14; -15,-8" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="980" cy="165" rx="300" ry="160" fill="url(#bp-glow-cyan)">
+      <animateTransform attributeName="transform" type="translate" values="12,10; -24,-10; 12,10" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <line x1="820" y1="12" x2="820" y2="228" stroke="#30363D" stroke-width="1" stroke-dasharray="4 6" stroke-opacity="0.55"/>
+    <rect x="-380" y="12" width="420" height="2.5" fill="url(#bp-shimmer)">
+      <animate attributeName="x" values="-400;1220" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="12" y="12" width="1176" height="216" rx="16" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+  <!-- Open Source Badge -->
+  <g>
+    <rect x="52" y="30" width="338" height="28" rx="14" fill="#0D1117" fill-opacity="0.88" stroke="#14B8A6" stroke-width="1" stroke-opacity="0.55"/>
+    <circle cx="72" cy="44" r="4" fill="none" stroke="#22C55E" stroke-width="1.5">
+      <animate attributeName="r" values="4;11;11" dur="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0;0" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="72" cy="44" r="4" fill="#22C55E" filter="url(#bp-blur)"/>
+    <text x="86" y="48" class="bp-mono" font-size="11" font-weight="700" letter-spacing="0.9" fill="#A7F3D0">OPEN SOURCE · CI-VERIFIED BLUEPRINT</text>
+  </g>
+
+  <text x="52" y="98" class="bp-sans" font-size="40" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Flutter Clean BLoC Blueprint</text>
+  <text x="52" y="128" class="bp-sans" font-size="17.5" font-weight="600" fill="#38BDF8">Feature-First Clean Architecture  ·  GetIt DI  ·  Cache-Aside Repository</text>
+
+  <rect x="52" y="144" width="720" height="1" fill="url(#bp-divider)"/>
+
+  <g>
+    <rect x="52" y="160" width="166" height="30" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="68" cy="175" r="3.5" fill="#14B8A6"/>
+    <text x="80" y="179" class="bp-mono" font-size="11" font-weight="600" fill="#E2E8F0">flutter_bloc ^9.1</text>
+
+    <rect x="230" y="160" width="136" height="30" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="246" cy="175" r="3.5" fill="#38BDF8"/>
+    <text x="258" y="179" class="bp-mono" font-size="11" font-weight="600" fill="#E2E8F0">get_it + dio</text>
+
+    <rect x="378" y="160" width="150" height="30" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="394" cy="175" r="3.5" fill="#22C55E"/>
+    <text x="406" y="179" class="bp-mono" font-size="11" font-weight="600" fill="#E2E8F0">Either&lt;Failure, T&gt;</text>
+
+    <rect x="540" y="160" width="166" height="30" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="556" cy="175" r="3.5" fill="#A855F7"/>
+    <text x="568" y="179" class="bp-mono" font-size="11" font-weight="600" fill="#E2E8F0">Unit + BLoC + Widget</text>
+  </g>
+
+  <text x="52" y="212" class="bp-mono" font-size="10.5" fill="#64748B">// Dart ^3.8.0  ·  strict-casts / strict-inference  ·  GitHub Actions CI Green</text>
+
+  <!-- Right Side CI Card -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,3; 0,-4; 0,3" dur="4.8s" repeatCount="indefinite"/>
+    <rect x="854" y="30" width="302" height="180" rx="14" fill="#0D1117" fill-opacity="0.92" stroke="#14B8A6" stroke-width="1.1" stroke-opacity="0.5"/>
+    <text x="874" y="54" class="bp-mono" font-size="10.5" font-weight="700" fill="#38BDF8">QUALITY &amp; CI GATES</text>
+    <circle cx="1132" cy="50" r="3.5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect x="874" y="68" width="262" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="88" class="bp-mono" font-size="10.5" fill="#E2E8F0">flutter analyze --fatal-infos</text>
+    <text x="1122" y="88" text-anchor="end" class="bp-mono" font-size="10.5" font-weight="700" fill="#22C55E">PASS</text>
+
+    <rect x="874" y="108" width="262" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="128" class="bp-mono" font-size="10.5" fill="#E2E8F0">flutter test (bloc + widget)</text>
+    <text x="1122" y="128" text-anchor="end" class="bp-mono" font-size="10.5" font-weight="700" fill="#22C55E">PASS</text>
+
+    <rect x="874" y="148" width="262" height="46" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="167" class="bp-mono" font-size="10" fill="#94A3B8">LAYER SEPARATION</text>
+    <text x="1122" y="167" text-anchor="end" class="bp-mono" font-size="10" font-weight="700" fill="#14B8A6">UI → BLoC → DATA</text>
+    <rect x="888" y="177" width="234" height="6" rx="3" fill="#0D1117"/>
+    <rect x="888" y="177" width="176" height="6" rx="3" fill="#14B8A6">
+      <animate attributeName="width" values="100;234;100" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

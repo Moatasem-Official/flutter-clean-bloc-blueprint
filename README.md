@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="./assets/banner.svg" alt="Flutter Clean BLoC Blueprint" width="100%" />
+</div>
+
+<br />
+
 # Flutter Clean BLoC Blueprint
 
 [![Flutter CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](./.github/workflows/flutter-ci.yml)
