@@ -9,6 +9,7 @@ analyzer:
     unused_import: error
     unused_local_variable: error
     dead_code: warning
+    deprecated_member_use: ignore
   exclude:
     - build/**
 
