@@ -1,0 +1,5 @@
+/// Centralized API endpoint constants for the showcase catalog API.
+abstract final class ApiEndpoints {
+  static const String baseUrl = 'https://fakestoreapi.com';
+  static const String products = '/products';
+}
